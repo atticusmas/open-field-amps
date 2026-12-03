@@ -1,0 +1,9 @@
+{
+ "about": "The size and SHA-256 amps.pack must have. build.py holds each build to them; build.py --update writes them anew.",
+ "files": {
+  "amps.pack": {
+   "bytes": 26590,
+   "sha256": "a4ee9fcee2e5d5340408feca454cabea9565a9a9e2856ed707d533e8d268beda"
+  }
+ }
+}

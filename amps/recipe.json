@@ -1,0 +1,120 @@
+{
+  "about": "amps: two guitar effects in the unit's own lists. porta, a cassette portastudio's channel as a preamp (trim into the op-amp's rails, the two shelves, the cassette's saturation, bump, top, wow, flutter); amp, six amp voicings with their cabinets. Effects of level 8 with pages of their own (a turning cassette with the trim's meter, an amp head whose grille is the voicing's) through level 10; no place of the firmware; needs the base.",
+  "name": "amps",
+  "version": 10,
+  "interface": 1,
+  "build": "build_amps",
+  "sources": [
+    "amps/amps.cpp",
+    "amps/amps_porta.s",
+    "amps/amps_amp.s",
+    "amps/amps_post.s",
+    "amps/amps_card.s",
+    "amps/amps_pictures.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [
+    {
+      "name": "amps-porta.svg",
+      "file": "amps/porta.svg.make"
+    },
+    {
+      "name": "amps-amp.svg",
+      "file": "amps/amp.svg.make"
+    }
+  ],
+  "card": {
+    "level": 10,
+    "frame": "amps_frame",
+    "pick": null,
+    "pictures": true,
+    "input": null,
+    "folders": [],
+    "asks": [
+      {
+        "kind": "effect",
+        "name": "porta",
+        "rides": "punch",
+        "mono": true,
+        "tails": false,
+        "cycles": 36000,
+        "state_bytes": 5632,
+        "state_align": 4,
+        "process": "porta_process",
+        "reset": "porta_reset",
+        "shown": "porta_shown",
+        "params": [
+          {
+            "name": "trim",
+            "low": 0,
+            "high": 100,
+            "start": 45
+          },
+          {
+            "name": "low",
+            "low": 0,
+            "high": 100,
+            "start": 50
+          },
+          {
+            "name": "high",
+            "low": 0,
+            "high": 100,
+            "start": 50
+          },
+          {
+            "name": "tape",
+            "low": 0,
+            "high": 100,
+            "start": 35
+          }
+        ]
+      },
+      {
+        "kind": "effect",
+        "name": "amp",
+        "rides": "punch",
+        "mono": true,
+        "tails": false,
+        "cycles": 64000,
+        "state_bytes": 1536,
+        "state_align": 4,
+        "process": "amp_process",
+        "reset": "amp_reset",
+        "shown": "amp_shown",
+        "params": [
+          {
+            "name": "model",
+            "low": 0,
+            "high": 5,
+            "start": 2
+          },
+          {
+            "name": "gain",
+            "low": 0,
+            "high": 100,
+            "start": 50
+          },
+          {
+            "name": "tone",
+            "low": 0,
+            "high": 100,
+            "start": 50
+          },
+          {
+            "name": "cab",
+            "low": 0,
+            "high": 100,
+            "start": 100
+          }
+        ]
+      }
+    ]
+  },
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null
+}

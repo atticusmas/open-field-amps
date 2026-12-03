@@ -1,0 +1,11 @@
+{
+ "about": "What of open-field amps is built with, and nothing else of it: its tools, its linker scripts and the base's card header (level 10), at this commit of open-field's main. build.py takes them from a checkout's history. amps changes no place of the firmware, so it is built with open-field's own profile of OS 1.7.3, profiles/op1f-1.7.3.json, taken from the same commit.",
+ "repository": "https://github.com/LaP0573/open-field",
+ "commit": "6ecc7388480d451425886ed834e42a9bfa499e4d",
+ "headers": [
+  "module/build_r6e_card.h"
+ ],
+ "profiles": [
+  "profiles/op1f-1.7.3.json"
+ ]
+}
