@@ -1,5 +1,7 @@
 # amps
 
+[![Ko-fi: tips welcome](https://img.shields.io/badge/Ko--fi-tips%20welcome-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/antinomicus)
+
 **Two guitar effects in the OP-1 Field's own effect lists.** **porta** is a Porta 424 channel used as a preamp: its trim pushed into op-amp clipping, its two-band EQ, a line amp that breaks up, and the cassette. **amp** is six amp voicings, each with its speaker cabinet.
 
 amps is a pack for [open-field](https://github.com/LaP0573/open-field), on an OP-1 Field running **OS 1.7.3** (the original release, `1.7.3+0`). Version 10, a card of level 10. It changes no place of the firmware: the two effects are asked of open-field's base through the pack's card, and they stand in the unit's effect lists beside TE's own.
